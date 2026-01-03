@@ -1,0 +1,7 @@
+{
+  "name": "Hilal Syariah Homestay",
+  "description": "Website Penginapan Syari’ah Sederhana AL HILAL - Ultra-modern, high-end hotel management system and landing page.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
